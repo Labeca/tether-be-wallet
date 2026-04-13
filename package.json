@@ -1,0 +1,17 @@
+{
+  "name": "tether-be-wallet",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "type": "commonjs",
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@hyperswarm/rpc": "^3.4.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  }
+}
